@@ -85,7 +85,11 @@ export function SystemInfoSection({ defaultValues }: SystemInfoSectionProps) {
   const normalizedDefaults: SystemInfoFormValues = {
     theme: {
       frontend:
-        defaultValues.theme?.frontend === 'classic' ? 'classic' : 'default',
+        defaultValues.theme?.frontend === 'classic'
+          ? 'classic'
+          : defaultValues.theme?.frontend === 'zr'
+            ? 'zr'
+            : 'default',
     },
     SystemName: normalizeValue(defaultValues.SystemName),
     ServerAddress: normalizeValue(defaultValues.ServerAddress),
