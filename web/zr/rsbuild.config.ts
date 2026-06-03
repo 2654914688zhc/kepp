@@ -73,6 +73,7 @@ export default defineConfig(({ envMode }) => {
       distPath: {
         root: 'dist',
       },
+      publicPath: '/',
     },
     performance: {
       removeConsole: isProd ? ['log'] : false,
